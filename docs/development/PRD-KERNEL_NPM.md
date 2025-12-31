@@ -1,9 +1,11 @@
 # PRD — AI-BOS Kernel NPM Package (SDK-Only SSOT)
 
 **Project Code:** KERNEL-NPM-001
-**Status:** APPROVED
-**Version:** 1.0.0
+**Status:** ✅ IMPLEMENTED
+**Version:** 1.1.0
 **Date:** 2025-12-31
+**Updated:** 2026-01-01
+**Published:** npm @aibos/kernel@1.1.0
 **Priority:** P0-CRITICAL
 **Owner:** Nexus Canon / AI-BOS
 **Scope:** L0 Kernel (Metadata Constitution)
