@@ -129,13 +129,13 @@ KERNEL_VERSION === package.json.version === snapshotVersion === DB kernel_metada
 
 ### VPM L1 Manifest (Active)
 
-| Property | Value |
-|----------|-------|
-| Snapshot | `snapshot:1.1.0:7b8bf10f` |
-| Version | 1.0.0 |
+| Property | Value                                                                                       |
+| -------- | ------------------------------------------------------------------------------------------- |
+| Snapshot | `snapshot:1.1.0:7b8bf10f`                                                                   |
+| Version  | 1.0.0                                                                                       |
 | Concepts | INVOICE, VENDOR, PAYMENT, CASE, CLAIM, DOCUMENT, COMPANY, TENANT, WORKFLOW, APPROVAL, AUDIT |
-| Policies | Full CRUD-S roles defined for all 11 concepts |
-| Workflow | INVOICE, CASE, CLAIM linked to `VALUESET_GLOBAL_WORKFLOW_STATE` |
+| Policies | Full CRUD-S roles defined for all 11 concepts                                               |
+| Workflow | INVOICE, CASE, CLAIM linked to `VALUESET_GLOBAL_WORKFLOW_STATE`                             |
 
 ---
 
