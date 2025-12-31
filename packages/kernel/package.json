@@ -1,22 +1,25 @@
 {
   "name": "@aibos/kernel",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "AIBOS Kernel - The Business Constitution (L0 SSOT)",
   "private": false,
   "type": "module",
+  "sideEffects": false,
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
     }
   },
   "files": [
     "dist",
     "registry.snapshot.json",
     "README.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "LICENSE"
   ],
   "keywords": [
     "kernel",

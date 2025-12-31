@@ -12,8 +12,14 @@ import { VALUE, VALUESET, VALUESET_COUNT, VALUE_COUNT } from "./values";
  * Must match:
  * - package.json version
  * - kernel_metadata.kernel_version in DB
+ * - registry.snapshot.json snapshotVersion
+ *
+ * Semver Policy:
+ * - PATCH = doc-only / tooling-only (no registry shape change)
+ * - MINOR = new concept/value set/value (backwards compatible additive)
+ * - MAJOR = rename/remove/change meaning (breaking change)
  */
-export const KERNEL_VERSION = "1.0.0" as const;
+export const KERNEL_VERSION = "1.1.0" as const;
 
 /**
  * Compute deterministic snapshot ID from registry contents.
@@ -62,7 +68,7 @@ export const KERNEL_REGISTRY_METADATA = {
     valueSets: VALUESET_COUNT,
     values: VALUE_COUNT,
   },
-  generatedAt: "2025-12-31T00:00:00.000Z",
+  generatedAt: "2026-01-01T00:00:00.000Z",
 } as const;
 
 /**

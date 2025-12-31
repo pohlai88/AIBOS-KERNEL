@@ -1,3 +1,18 @@
+// @aibos/kernel - In-Memory Concept Registry
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// PURPOSE: This is an in-memory helper registry used for validation, testing,
+// and build-time snapshotting. The database (kernel_concept_registry) remains
+// the runtime state. The Kernel constants (concepts.ts) remain the L0 truth.
+//
+// This file is NOT an alternative source of truth. It provides:
+// - Local validation without DB access
+// - Unit test support (no network dependency)
+// - Build-time snapshot generation (registry.snapshot.json)
+// - Fallback behavior for read-only/offline modes
+//
+// Law: This registry must never compete with DB for runtime state.
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 import { CanonId } from "./canonId";
 
 // Note: ConceptId is now exported from ./concepts.ts as a typed union

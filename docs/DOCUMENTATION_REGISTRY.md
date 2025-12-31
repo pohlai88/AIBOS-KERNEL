@@ -1,7 +1,7 @@
 # Documentation Registry
 
-**Version:** 1.1.0  
-**Last Updated:** 2025-12-30  
+**Version:** 1.2.0
+**Last Updated:** 2026-01-01
 **Status:** Active
 
 ---
@@ -9,6 +9,7 @@
 ## Purpose
 
 This registry tracks all documentation in the repository, ensuring:
+
 - No duplicates
 - Proper categorization
 - Version control
@@ -36,15 +37,15 @@ docs/
 
 **Location:** `docs/ssot/`
 
-**Note:** Some SSOT documents are referenced in `.cursorrules` and may not yet be present in repository.  
+**Note:** Some SSOT documents are referenced in `.cursorrules` and may not yet be present in repository.
 **Location:** `docs/ssot/db/`
 
-| Document | Version | Status | Description |
-|----------|---------|--------|-------------|
-| `db/NEXUS_CANON_V5_KERNEL_DOCTRINE.md` | 5.1.0 | ✅ Active | Absolute authority for Kernel Doctrine (Gold Master / SSOT) |
-| `db/DB_GUARDRAIL_MATRIX.md` | 1.1.0 | ✅ Active | Database guardrails and constraints (SSOT operational matrix) |
-| `db/JSONB_CONTRACT_REGISTRY.md` | 1.0.0 | ✅ Active | Detailed JSONB contract definitions with Zod schemas (Annex to DB_GUARDRAIL_MATRIX.md) |
-| `PRD_KERNEL_NEXUS_CANON.md` | 1.0 | ⚠️ Referenced | Product requirements for Kernel Canon (referenced in .cursorrules) |
+| Document                               | Version | Status        | Description                                                                            |
+| -------------------------------------- | ------- | ------------- | -------------------------------------------------------------------------------------- |
+| `db/NEXUS_CANON_V5_KERNEL_DOCTRINE.md` | 5.1.0   | ✅ Active     | Absolute authority for Kernel Doctrine (Gold Master / SSOT)                            |
+| `db/DB_GUARDRAIL_MATRIX.md`            | 1.1.0   | ✅ Active     | Database guardrails and constraints (SSOT operational matrix)                          |
+| `db/JSONB_CONTRACT_REGISTRY.md`        | 1.0.0   | ✅ Active     | Detailed JSONB contract definitions with Zod schemas (Annex to DB_GUARDRAIL_MATRIX.md) |
+| `PRD_KERNEL_NEXUS_CANON.md`            | 1.0     | ⚠️ Referenced | Product requirements for Kernel Canon (referenced in .cursorrules)                     |
 
 ---
 
@@ -52,14 +53,14 @@ docs/
 
 **Location:** `docs/development/`
 
-**Note:** Development guides referenced in registry but not yet present in repository.  
+**Note:** Development guides referenced in registry but not yet present in repository.
 **Expected Location:** `docs/development/` when created.
 
-| Document | Version | Status | Description |
-|----------|---------|--------|-------------|
-| `VMP_TO_NA_MIGRATION_GUIDE.md` | 1.0 | ⚠️ Referenced | Migration guide from vmp- to na- classes |
-| `TODO_MCP_BEST_PRACTICES.md` | 1.0 | ⚠️ Referenced | MCP best practices and guidelines |
-| `SHIP1.0.md` | 1.0 | ⚠️ Referenced | Shipping standards and requirements |
+| Document                       | Version | Status        | Description                              |
+| ------------------------------ | ------- | ------------- | ---------------------------------------- |
+| `VMP_TO_NA_MIGRATION_GUIDE.md` | 1.0     | ⚠️ Referenced | Migration guide from vmp- to na- classes |
+| `TODO_MCP_BEST_PRACTICES.md`   | 1.0     | ⚠️ Referenced | MCP best practices and guidelines        |
+| `SHIP1.0.md`                   | 1.0     | ⚠️ Referenced | Shipping standards and requirements      |
 
 ---
 
@@ -67,16 +68,17 @@ docs/
 
 **Location:** `docs/architecture/`
 
-**Note:** Architecture documents referenced in registry but not yet present in repository.  
+**Note:** Architecture documents referenced in registry but not yet present in repository.
 **Expected Location:** `docs/architecture/` when created.
 
-| Document | Version | Status | Description |
-|----------|---------|--------|-------------|
-| `AIBOS_DESIGN_SYSTEM_EVALUATION.md` | 1.0 | ⚠️ Referenced | AIBOS design system evaluation |
-| `AIBOS_DESIGN_SYSTEM_FINAL_DECISION.md` | 1.0 | ⚠️ Referenced | Final decision on AIBOS adoption |
-| `AIBOS_DESIGN_SYSTEM_WORKFLOW.md` | 1.0 | ⚠️ Referenced | AIBOS design system workflow |
-| `AIBOS_FINAL_DECISION_SUMMARY.md` | 1.0 | ⚠️ Referenced | Summary of AIBOS decision |
-| `GODVIEW_IMPLEMENTATION_COMPLETE.md` | 1.0 | ⚠️ Referenced | GODVIEW implementation status |
+| Document                                        | Version | Status        | Description                                         |
+| ----------------------------------------------- | ------- | ------------- | --------------------------------------------------- |
+| `kernel/ADR-001-MANIFEST-RESOLVER-PLACEMENT.md` | 1.0     | ✅ Active     | ADR: Manifest Resolver placement & phase boundaries |
+| `AIBOS_DESIGN_SYSTEM_EVALUATION.md`             | 1.0     | ⚠️ Referenced | AIBOS design system evaluation                      |
+| `AIBOS_DESIGN_SYSTEM_FINAL_DECISION.md`         | 1.0     | ⚠️ Referenced | Final decision on AIBOS adoption                    |
+| `AIBOS_DESIGN_SYSTEM_WORKFLOW.md`               | 1.0     | ⚠️ Referenced | AIBOS design system workflow                        |
+| `AIBOS_FINAL_DECISION_SUMMARY.md`               | 1.0     | ⚠️ Referenced | Summary of AIBOS decision                           |
+| `GODVIEW_IMPLEMENTATION_COMPLETE.md`            | 1.0     | ⚠️ Referenced | GODVIEW implementation status                       |
 
 ---
 
@@ -84,31 +86,31 @@ docs/
 
 **Location:** `docs/integrations/`
 
-| Document | Version | Status | Description |
-|----------|---------|--------|-------------|
-| `aibos/AIBOS_HEADLESS_APPLICATION.md` | 1.0 | ✅ Active | AIBOS headless application guide |
-| `aibos/AIBOS_NEXTUI_INTEGRATION_GUIDE.md` | 1.0 | ✅ Active | AIBOS + NextUI integration guide |
-| `aibos/AIBOS_IMPLEMENTATION_REPORT.md` | 1.0 | ✅ Active | AIBOS implementation report |
-| `figma/FIGMA_AIBOS_HEADLESS_INTEGRATION.md` | 1.0 | ✅ Active | Figma AIBOS headless integration guide |
-| `nextui/NEXTUI_STATUS_INDICATOR_REQUIREMENTS.md` | 1.0 | ✅ Active | NextUI status indicator requirements |
-| `nextjs/NEXTJS_DESIGN_SYSTEM_IMPROVEMENTS.md` | 1.0 | ✅ Active | Next.js design system improvements |
-| `nextjs/NEXTJS_MCP_AUDIT_REPORT_2025-12-30.md` | 1.0 | ✅ Active | Next.js MCP comprehensive audit report |
-| `nextjs/UI_UX_IMPROVEMENTS.md` | 1.0 | ✅ Active | UI/UX improvements guide |
-| `nextjs/PERFORMANCE_MONITORING_SETUP.md` | 1.0 | ✅ Active | Performance monitoring setup guide |
-| `nextjs/MCP_EFFICIENCY_TRACKER.md` | 1.0 | ✅ Active | MCP efficiency tracking document |
-| `supabase/SUPABASE_MCP_OPTIMIZATION_REPORT.md` | 1.0 | ✅ Active | Supabase optimization report |
-| `STRATEGIC_ADJUSTMENTS.md` | 1.0 | ✅ Active | Strategic adjustments documentation |
-| `VENDOR_PORTAL_IMPLEMENTATION_COMPLETE.md` | 1.0 | ✅ Active | Vendor portal implementation complete report |
+| Document                                         | Version | Status    | Description                                  |
+| ------------------------------------------------ | ------- | --------- | -------------------------------------------- |
+| `aibos/AIBOS_HEADLESS_APPLICATION.md`            | 1.0     | ✅ Active | AIBOS headless application guide             |
+| `aibos/AIBOS_NEXTUI_INTEGRATION_GUIDE.md`        | 1.0     | ✅ Active | AIBOS + NextUI integration guide             |
+| `aibos/AIBOS_IMPLEMENTATION_REPORT.md`           | 1.0     | ✅ Active | AIBOS implementation report                  |
+| `figma/FIGMA_AIBOS_HEADLESS_INTEGRATION.md`      | 1.0     | ✅ Active | Figma AIBOS headless integration guide       |
+| `nextui/NEXTUI_STATUS_INDICATOR_REQUIREMENTS.md` | 1.0     | ✅ Active | NextUI status indicator requirements         |
+| `nextjs/NEXTJS_DESIGN_SYSTEM_IMPROVEMENTS.md`    | 1.0     | ✅ Active | Next.js design system improvements           |
+| `nextjs/NEXTJS_MCP_AUDIT_REPORT_2025-12-30.md`   | 1.0     | ✅ Active | Next.js MCP comprehensive audit report       |
+| `nextjs/UI_UX_IMPROVEMENTS.md`                   | 1.0     | ✅ Active | UI/UX improvements guide                     |
+| `nextjs/PERFORMANCE_MONITORING_SETUP.md`         | 1.0     | ✅ Active | Performance monitoring setup guide           |
+| `nextjs/MCP_EFFICIENCY_TRACKER.md`               | 1.0     | ✅ Active | MCP efficiency tracking document             |
+| `supabase/SUPABASE_MCP_OPTIMIZATION_REPORT.md`   | 1.0     | ✅ Active | Supabase optimization report                 |
+| `STRATEGIC_ADJUSTMENTS.md`                       | 1.0     | ✅ Active | Strategic adjustments documentation          |
+| `VENDOR_PORTAL_IMPLEMENTATION_COMPLETE.md`       | 1.0     | ✅ Active | Vendor portal implementation complete report |
 
 ## Standards & Meta Documentation
 
 **Location:** `docs/`
 
-| Document | Version | Status | Description |
-|----------|---------|--------|-------------|
-| `DOCUMENTATION_STANDARDS.md` | 1.0.0 | ✅ Active | Rules and guidelines for documentation |
-| `DOCUMENTATION_REGISTRY.md` | 1.0.0 | ✅ Active | Master registry of all documentation |
-| `COMPLIANCE_REPORT.md` | 1.0.0 | ✅ Active | Documentation standards compliance report |
+| Document                     | Version | Status    | Description                               |
+| ---------------------------- | ------- | --------- | ----------------------------------------- |
+| `DOCUMENTATION_STANDARDS.md` | 1.0.0   | ✅ Active | Rules and guidelines for documentation    |
+| `DOCUMENTATION_REGISTRY.md`  | 1.0.0   | ✅ Active | Master registry of all documentation      |
+| `COMPLIANCE_REPORT.md`       | 1.0.0   | ✅ Active | Documentation standards compliance report |
 
 ---
 
@@ -118,10 +120,10 @@ docs/
 
 ### Active Reports
 
-| Document | Version | Status | Description |
-|----------|---------|--------|-------------|
-| `PRD_KERNEL_NEXUS_CANON_COMPLIANCE_REPORT.md` | 1.0 | ⚠️ Referenced | PRD compliance report (referenced in registry) |
-| `NEXTJS_MCP_OPTIMIZATION_REPORT.md` | 1.0 | ⚠️ Referenced | Next.js optimization report (referenced in registry) |
+| Document                                      | Version | Status        | Description                                          |
+| --------------------------------------------- | ------- | ------------- | ---------------------------------------------------- |
+| `PRD_KERNEL_NEXUS_CANON_COMPLIANCE_REPORT.md` | 1.0     | ⚠️ Referenced | PRD compliance report (referenced in registry)       |
+| `NEXTJS_MCP_OPTIMIZATION_REPORT.md`           | 1.0     | ⚠️ Referenced | Next.js optimization report (referenced in registry) |
 
 ### Archived Reports
 
@@ -174,10 +176,12 @@ docs/
 ## Root Directory Files
 
 **Allowed in Root:**
+
 - `README.md` - Project README (ONLY markdown file allowed in root)
 - Configuration files (package.json, tsconfig.json, etc.)
 
 **Forbidden in Root:**
+
 - ❌ Any other `.md` files (must be in `docs/`)
 - ❌ Duplicate documentation
 - ❌ Unversioned documentation
@@ -193,6 +197,7 @@ docs/
 - **PATCH:** Corrections, clarifications, minor updates
 
 **Version History:**
+
 - Track in document header
 - Update registry when version changes
 - Archive old versions if major rewrite
@@ -214,6 +219,7 @@ docs/
 **Format:** `UPPERCASE_WITH_UNDERSCORES.md`
 
 **Examples:**
+
 - ✅ `NEXUS_CANON_V5_KERNEL_DOCTRINE.md`
 - ✅ `AIBOS_DESIGN_SYSTEM_EVALUATION.md`
 - ❌ `aibos-design-system.md` (wrong case)
@@ -224,6 +230,7 @@ docs/
 ## Discovery Guide
 
 **Looking for:**
+
 - **Kernel Doctrine?** → `docs/ssot/db/NEXUS_CANON_V5_KERNEL_DOCTRINE.md`
 - **Database Rules?** → `docs/ssot/db/DB_GUARDRAIL_MATRIX.md`
 - **JSONB Contracts?** → `docs/ssot/db/JSONB_CONTRACT_REGISTRY.md`
@@ -234,8 +241,8 @@ docs/
 
 ---
 
-**Registry Maintained By:** Repository Maintainers  
-**Last Audit:** 2025-12-30  
+**Registry Maintained By:** Repository Maintainers
+**Last Audit:** 2025-12-30
 **Next Review:** After major documentation changes
 
 ---
@@ -245,11 +252,11 @@ docs/
 **Action:** Archived 19 legacy, duplicate, and deprecated files to `docs/reports/archive/`
 
 **Files Archived:**
-- 5 historical cleanup files (CLEANUP_*, FINAL_*, REPOSITORY_*, ACTUAL_*)
-- 6 Next.js audit iteration files (AUDIT_* critique/correction files)
+
+- 5 historical cleanup files (CLEANUP*\*, FINAL*_, REPOSITORY\__, ACTUAL\_\*)
+- 6 Next.js audit iteration files (AUDIT\_\* critique/correction files)
 - 2 MCP setup files (MCP_INTEGRATION_SUMMARY, MCP_TOOL_USAGE_CORRECTION)
 - 5 Vendor Portal duplicate files (consolidated into VENDOR_PORTAL_IMPLEMENTATION_COMPLETE.md)
 - 1 Next.js audit request (audit completed)
 
 **Result:** Clean documentation structure with only active, current files in main directories.
-

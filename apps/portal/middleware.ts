@@ -1,21 +1,19 @@
 import { type NextRequest, NextResponse } from "next/server";
+import { manifestGuardMiddleware, shouldGuardPath } from "./lib/manifest-guard";
 
 /**
- * NEXUS Landing Page Rotation Middleware
+ * NEXUS Portal Middleware
  *
- * Randomly serves one of the static HTML landing pages from /public/landing/
- * when users visit the root path (/).
+ * Handles:
+ * 1. Manifest governance enforcement for API routes
+ * 2. Landing page rotation for root path
  *
- * Configuration:
- * - LANDING_PAGES: Array of available landing page filenames
- * - ROTATION_ENABLED: Set to false to disable rotation and use default Next.js page
- * - ROTATION_COOKIE_NAME: Cookie name to optionally persist landing page selection
- *
- * @see apps/portal/public/landing/README.md for full documentation
+ * @see apps/portal/lib/manifest-guard.ts for manifest enforcement
+ * @see apps/portal/public/landing/README.md for landing page rotation
  */
 
 // ═══════════════════════════════════════════════════════════════════════════════
-// CONFIGURATION
+// LANDING PAGE CONFIGURATION
 // ═══════════════════════════════════════════════════════════════════════════════
 
 const ROTATION_ENABLED = true;
@@ -49,10 +47,23 @@ const PERSIST_LANDING = false;
 // MIDDLEWARE LOGIC
 // ═══════════════════════════════════════════════════════════════════════════════
 
-export function middleware(request: NextRequest) {
+export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  // Only intercept the root path
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 1. MANIFEST GOVERNANCE (API Routes)
+  // ─────────────────────────────────────────────────────────────────────────────
+  if (shouldGuardPath(pathname)) {
+    const guardResult = await manifestGuardMiddleware(request);
+    if (guardResult) {
+      // Request blocked by manifest policy
+      return guardResult;
+    }
+  }
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 2. LANDING PAGE ROTATION (Root Path Only)
+  // ─────────────────────────────────────────────────────────────────────────────
   if (pathname !== "/") {
     return NextResponse.next();
   }
@@ -115,12 +126,8 @@ export function middleware(request: NextRequest) {
 // ═══════════════════════════════════════════════════════════════════════════════
 
 export const config = {
-  // Only run middleware on root path
-  // Excludes API routes, static files, and other paths
-  matcher: [
-    "/",
-    // Add more paths here if you want rotation on other routes
-    // '/welcome',
-    // '/home',
-  ],
+  // Run middleware on:
+  // 1. Root path (landing page rotation)
+  // 2. API routes (manifest governance)
+  matcher: ["/", "/api/:path*"],
 };

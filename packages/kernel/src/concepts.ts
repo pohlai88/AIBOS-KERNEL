@@ -17,7 +17,7 @@ export type ConceptCategory =
 /**
  * CONCEPT - The Business Ontology
  *
- * 30 canonical concepts organized by category.
+ * 31 canonical concepts organized by category.
  * These define WHAT EXISTS in AI-BOS.
  *
  * @example
@@ -30,7 +30,7 @@ export type ConceptCategory =
  */
 export const CONCEPT = {
   // ─────────────────────────────────────────────────────────────────────────
-  // ENTITY (12) - Core business objects
+  // ENTITY (13) - Core business objects
   // ─────────────────────────────────────────────────────────────────────────
   BANK: "CONCEPT_BANK",
   CASE: "CONCEPT_CASE",
@@ -43,6 +43,8 @@ export const CONCEPT = {
   INVOICE: "CONCEPT_INVOICE",
   PARTY: "CONCEPT_PARTY",
   RATING: "CONCEPT_RATING",
+  /** Governance boundary entity — NOT automatically included in business cell allowlists */
+  TENANT: "CONCEPT_TENANT",
   VENDOR: "CONCEPT_VENDOR",
 
   // ─────────────────────────────────────────────────────────────────────────
@@ -104,6 +106,7 @@ export const CONCEPT_CATEGORY: Record<ConceptId, ConceptCategory> = {
   [CONCEPT.INVOICE]: "ENTITY",
   [CONCEPT.PARTY]: "ENTITY",
   [CONCEPT.RATING]: "ENTITY",
+  [CONCEPT.TENANT]: "ENTITY",
   [CONCEPT.VENDOR]: "ENTITY",
   // ATTRIBUTE
   [CONCEPT.APPROVAL_LEVEL]: "ATTRIBUTE",
@@ -131,4 +134,4 @@ export const CONCEPT_CATEGORY: Record<ConceptId, ConceptCategory> = {
 /**
  * Concept count for validation
  */
-export const CONCEPT_COUNT = 30 as const;
+export const CONCEPT_COUNT = 31 as const;

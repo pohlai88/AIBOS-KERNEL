@@ -15,12 +15,17 @@ export * from "./version";
 // L0 Runtime Utilities
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 export * from "./canonId";
-export * from "./concept";
+export * from "./concept-registry";
 export * from "./design_system";
 export * from "./errors";
 export * from "./schemaHeader";
 export * from "./status";
 export * from "./zod";
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// L1-L3 Manifest Governance Layer
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+export * from "./manifest";
 
 // ⚠️ REMOVED: Domain logic moved to VPM canon packages
 // - vendor.ts → @nexus/canon-vendor

@@ -27,6 +27,7 @@
     "CONCEPT_RELATIONSHIP",
     "CONCEPT_RISK",
     "CONCEPT_STATUS",
+    "CONCEPT_TENANT",
     "CONCEPT_VENDOR",
     "CONCEPT_VENDOR_COMPANY_LINK",
     "CONCEPT_WORKFLOW"
@@ -111,6 +112,6 @@
     "VALUESET_GLOBAL_RISK_FLAG": ["none", "low", "medium", "high", "critical"],
     "VALUESET_GLOBAL_PRIORITY_LEVEL": ["low", "medium", "high", "urgent"]
   },
-  "exportedAt": "2025-12-31T00:00:00.000Z",
-  "snapshotVersion": "1.0.0"
+  "exportedAt": "2026-01-01T00:00:00.000Z",
+  "snapshotVersion": "1.1.0"
 }

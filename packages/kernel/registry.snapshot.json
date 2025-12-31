@@ -1,9 +1,9 @@
 {
-  "kernelVersion": "1.0.0",
-  "snapshotId": "snapshot:1.0.0:12ff1ea5",
-  "generatedAt": "2025-12-31T07:21:35.987Z",
+  "kernelVersion": "1.1.0",
+  "snapshotId": "snapshot:1.1.0:7b8bf10f",
+  "generatedAt": "2025-12-31T19:51:26.585Z",
   "counts": {
-    "concepts": 30,
+    "concepts": 31,
     "valueSets": 12,
     "values": 62
   },
@@ -142,6 +142,11 @@
       "key": "STATUS",
       "id": "CONCEPT_STATUS",
       "category": "ATTRIBUTE"
+    },
+    {
+      "key": "TENANT",
+      "id": "CONCEPT_TENANT",
+      "category": "ENTITY"
     },
     {
       "key": "VENDOR",
