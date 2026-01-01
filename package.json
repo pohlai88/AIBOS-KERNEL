@@ -16,7 +16,8 @@
     "precommit": "pnpm typecheck:portal && pnpm lint",
     "prepare": "husky",
     "kernel:export-snapshot": "tsx scripts/export-kernel-registry.ts",
-    "audit:no-drift": "tsx scripts/audit-kernel-drift.ts"
+    "audit:no-drift": "tsx scripts/audit-kernel-drift.ts",
+    "audit:law": "tsx scripts/audit-law.ts"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
